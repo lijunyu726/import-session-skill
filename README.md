@@ -19,13 +19,7 @@
 
 ## 安装
 
-使用 npm 的 `skills` 工具安装（不指定 `-a`，由你在交互界面自行选择安装到哪些工具，如 Antigravity、Claude Code、Codex 等）：
-
-```bash
-npx skills add lijunyu726/import-session-skill
-```
-
-如需全局安装（同样交互选择目标工具）：
+使用 npm 的 `skills` 工具全局安装（交互界面自行选择安装到哪些工具，如 Antigravity、Claude Code、Codex 等）：
 
 ```bash
 npx skills add lijunyu726/import-session-skill -g
