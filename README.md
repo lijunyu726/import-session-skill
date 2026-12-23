@@ -25,8 +25,6 @@
 npx skills add lijunyu726/import-session-skill -g
 ```
 
-> 说明：若仓库为私有，执行 `npx skills add` 需本机已登录对应的 Git / GitHub 凭证；如公开仓库则可直接免登录安装。
-
 ## 运行与使用
 
 安装后，在 Antigravity 对话中直接说「导入 Claude/Codex 会话」「把某条历史对话接过来」「搜索 Claude/Codex 历史会话」即可触发；也可直接运行脚本（以下以 skill 安装目录为 `<SKILL_DIR>`）：
